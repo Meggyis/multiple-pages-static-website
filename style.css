@@ -1,0 +1,14 @@
+body {
+    background: turquoise;
+}
+h1 {
+    color: white;
+    text-align: center;
+}
+h2 {
+    color: white;
+    text-align: left;
+}
+a {
+    color: yellow;
+}
